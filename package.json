@@ -1,0 +1,23 @@
+{
+  "name": "github-readme-flow",
+  "version": "0.3.0",
+  "description": "Automated GitHub README & repository showcase workflow with author questionnaire, Human+AI readability standards, SemVer release tracking, and a zero-dependency pre-publish audit gate.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edwin0912-00/github-readme-flow.git"
+  },
+  "scripts": {
+    "audit": "python3 scripts/audit-repo.py .",
+    "test": "python3 -m unittest discover -s tests -v",
+    "bump": "python3 scripts/bump-version.py"
+  },
+  "keywords": [
+    "github",
+    "readme",
+    "agent-skills",
+    "documentation",
+    "semver",
+    "workflow"
+  ]
+}
